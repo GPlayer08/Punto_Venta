@@ -1,0 +1,25 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+body { background: #f4f6f8; color: #263238; padding: 20px; }
+.contenedor { max-width: 960px; margin: 0 auto; }
+h1, h2 { margin-bottom: 16px; color: #1a237e; }
+.tarjeta {
+  background: #fff; border-radius: 8px; padding: 24px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1); margin-bottom: 20px;
+}
+label { display: block; margin-top: 12px; font-weight: 600; font-size: 14px; }
+input, select { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #ccc; border-radius: 4px; }
+button {
+  margin-top: 18px; padding: 10px 18px; background: #1a237e; color: #fff;
+  border: none; border-radius: 4px; cursor: pointer; font-size: 15px;
+}
+button:hover { background: #283593; }
+.mensaje-error { background: #ffebee; color: #c62828; padding: 10px; border-radius: 4px; margin-bottom: 12px; }
+.mensaje-exito { background: #e8f5e9; color: #2e7d32; padding: 10px; border-radius: 4px; margin-bottom: 12px; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e0e0e0; }
+th { background: #1a237e; color: #fff; }
+.estado-disponible { color: #2e7d32; font-weight: 600; }
+.estado-ocupada { color: #c62828; font-weight: 600; }
+.estado-mantenimiento { color: #ef6c00; font-weight: 600; }
+.tipo-grupo { margin-bottom: 28px; }
+nav a { margin-right: 16px; color: #1a237e; text-decoration: none; font-weight: 600; }
